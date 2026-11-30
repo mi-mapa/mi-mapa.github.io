@@ -1,8 +1,13 @@
 {
-  "format": "hoy",
-  "date": "2026-11-29",
-  "caption": "Hoy es un buen día para consolidar.\n\nTermina y entrega algo que ya venías trabajando.\n\nEl animal del día es Cabra. En tu carta puedes ver cómo esta fecha se relaciona contigo.\n\nDescubre tu carta completa gratis en mi-mapa.github.io.",
+  "format": "semana-a",
+  "date": "2026-11-30",
+  "caption": "Esta semana, cada animal tiene recomendaciones distintas. Busca el tuyo por año de nacimiento y descubre el resto de tu carta gratis en MI MAPA.\n\nDescubre tu carta completa gratis en mi-mapa.github.io.",
   "items": [
-    "hoy-2026-11-29-1.jpg"
+    "semana-a-2026-11-30-1.jpg",
+    "semana-a-2026-11-30-2.jpg",
+    "semana-a-2026-11-30-3.jpg",
+    "semana-a-2026-11-30-4.jpg",
+    "semana-a-2026-11-30-5.jpg",
+    "semana-a-2026-11-30-6.jpg"
   ]
 }
