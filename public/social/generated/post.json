@@ -1,8 +1,13 @@
 {
-  "format": "hoy",
-  "date": "2026-12-04",
-  "caption": "Hoy es un buen día para depurar.\n\nTermina pendientes, ordena archivos o quita de tu agenda lo que ya estorba.\n\nEl animal del día es Rata. En tu carta puedes ver cómo esta fecha se relaciona contigo.\n\nDescubre tu carta completa gratis en mi-mapa.github.io.",
+  "format": "semana-a",
+  "date": "2026-12-05",
+  "caption": "Esta semana, cada animal tiene recomendaciones distintas. Busca el tuyo por año de nacimiento y descubre el resto de tu carta gratis en MI MAPA.\n\nDescubre tu carta completa gratis en mi-mapa.github.io.",
   "items": [
-    "hoy-2026-12-04-1.jpg"
+    "semana-a-2026-12-05-1.jpg",
+    "semana-a-2026-12-05-2.jpg",
+    "semana-a-2026-12-05-3.jpg",
+    "semana-a-2026-12-05-4.jpg",
+    "semana-a-2026-12-05-5.jpg",
+    "semana-a-2026-12-05-6.jpg"
   ]
 }
